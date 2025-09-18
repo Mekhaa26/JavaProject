@@ -1,0 +1,146 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container1{
+    background-color: rgb(220, 220, 220);
+    width: 100%;
+    height: 10%;
+    margin-bottom: 70px;
+}
+.innerContainer{
+    display: flex;
+    justify-content:space-between;
+    margin-left: 5%;
+}
+.imgUpper img{
+    width: 17%;
+    height: 70%;
+    margin: 5px 10px;
+}
+.upperButton{
+    display: flex;
+    align-items: center;
+    margin-right: 5%;
+}
+.upperButton button{
+    padding: 0px 10px;
+    margin: 0px 10px;
+    margin-bottom: 25px;
+}
+.upperButton button a{
+    text-decoration: none;
+    text-transform: capitalize;
+    font-weight: bold;
+}
+.login{
+    border: 2px solid rgb(0, 157, 255);
+    border-radius: 8px;
+}
+.login a{
+    color: rgb(0, 157, 255);
+}
+.login:hover{
+    transition: 0.5s;
+    background-color: rgb(0, 157, 255);
+}
+.login:hover a{
+    color: aliceblue;
+}
+.register{
+    border: 2px solid rgb(6, 128, 0);
+    border-radius: 8px;
+}
+.register a{
+    color: rgb(6, 128, 0);
+}
+.register:hover{
+    background-color: rgb(6, 128, 0);
+    transition: 0.5s;
+}
+.register:hover a{
+    color: aliceblue;
+}
+/* ///////////////////////////// */
+.containerBox {
+  background-color: rgb(220, 220, 220);
+  width: 50%;
+  padding: 20px;
+  margin: auto;
+  border-radius: 10px;
+  height: 35%;
+}
+.emailForm{
+    margin-bottom: 20px;
+}
+.emails{
+    flex: 1; 
+    display: flex;
+    flex-direction: column; 
+}
+.emails label {
+  margin-bottom: 1px;
+  font-weight: bold;
+  padding: 8px;
+}
+
+.emails input {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  width: 100%;
+  outline: none;
+}
+
+.passwordForm{
+    margin-bottom: 20px;
+}
+.passwords{
+    flex: 1; 
+    display: flex;
+    flex-direction: column; 
+}
+.passwords label {
+  margin-bottom: 1px;
+  font-weight: bold;
+  padding: 8px;
+}
+
+.passwords input {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  width: 100%;
+  outline: none;
+}
+.submit{
+    margin-bottom: 20px;
+}
+.submit input{
+    background-color: rgb(0, 157, 255);
+    color: aliceblue;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    width: 10%;
+    height: 10%;
+    font-weight: bold;
+}
+.check{
+    font-weight: bold;
+}
+.check a{
+    color: rgb(0, 157, 255);
+    text-decoration: none;
+}
+.remember{
+    flex: 1;
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+    margin: 5px 0px;
+}
+.remember h6{
+    margin-top: 5px;
+    font-weight: bold;
+}
